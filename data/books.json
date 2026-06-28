@@ -1,0 +1,173 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Laskar Pelangi",
+      "author": "Andrea Hirata",
+      "isbn": "978-979-1227-78-5",
+      "category": "Novel",
+      "publisher": "Bentang Pustaka",
+      "year": 2005,
+      "stock": 5,
+      "available": 3,
+      "cover": "https://picsum.photos/seed/laskar/300/400",
+      "description": "Kisah inspiratif tentang sepuluh anak dari Pulau Belitong yang berjuang mengejar pendidikan di SD Muhammadiyah, sekolah miskin yang hampir ditutup."
+    },
+    {
+      "id": 2,
+      "title": "Bumi Manusia",
+      "author": "Pramoedya Ananta Toer",
+      "isbn": "978-979-9738-63-2",
+      "category": "Novel",
+      "publisher": "Hasta Mitra",
+      "year": 1980,
+      "stock": 4,
+      "available": 2,
+      "cover": "https://picsum.photos/seed/bumi/300/400",
+      "description": "Novel sejarah yang menceritakan kehidupan Minke, seorang pribumi yang berjuang melawan kolonialisme Belanda di awal abad ke-20."
+    },
+    {
+      "id": 3,
+      "title": "Algoritma dan Struktur Data",
+      "author": "Rinaldi Munir",
+      "isbn": "978-979-769-346-0",
+      "category": "Teknologi",
+      "publisher": "Informatika",
+      "year": 2019,
+      "stock": 8,
+      "available": 6,
+      "cover": "https://picsum.photos/seed/algo/300/400",
+      "description": "Buku teks komprehensif tentang algoritma dan struktur data untuk mahasiswa ilmu komputer. Mencakup sorting, searching, tree, graph, dan kompleksitas algoritma."
+    },
+    {
+      "id": 4,
+      "title": "Sapiens: Riwayat Singkat Umat Manusia",
+      "author": "Yuval Noah Harari",
+      "isbn": "978-979-769-346-1",
+      "category": "Sejarah",
+      "publisher": "Genta Publishing",
+      "year": 2017,
+      "stock": 3,
+      "available": 1,
+      "cover": "https://picsum.photos/seed/sapiens/300/400",
+      "description": "Eksplorasi revolusioner tentang sejarah umat manusia dari zaman batu hingga era modern, membahas revolusi kognitif, pertanian, dan sains."
+    },
+    {
+      "id": 5,
+      "title": "Matematika untuk SMP Kelas 8",
+      "author": "Tim Penulis",
+      "isbn": "978-602-1234-56-7",
+      "category": "Pendidikan",
+      "publisher": "Erlangga",
+      "year": 2022,
+      "stock": 15,
+      "available": 12,
+      "cover": "https://picsum.photos/seed/math/300/400",
+      "description": "Buku pelajaran matematika SMP kelas 8 sesuai Kurikulum Merdeka. Dilengkapi latihan soal dan pembahasan."
+    },
+    {
+      "id": 6,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "isbn": "978-984-5678-90-1",
+      "category": "Pengembangan Diri",
+      "publisher": "Gramedia Pustaka",
+      "year": 2020,
+      "stock": 6,
+      "available": 4,
+      "cover": "https://picsum.photos/seed/habits/300/400",
+      "description": "Panduan praktis membangun kebiasaan baik dan menghilangkan kebiasaan buruk melalui perubahan kecil yang konsisten."
+    },
+    {
+      "id": 7,
+      "title": "Fisika Dasar Jilid 1",
+      "author": "Halliday & Resnick",
+      "isbn": "978-979-1234-56-8",
+      "category": "Sains",
+      "publisher": "Erlangga",
+      "year": 2018,
+      "stock": 10,
+      "available": 7,
+      "cover": "https://picsum.photos/seed/fisika/300/400",
+      "description": "Buku teks fisika dasar yang widely used di perguruan tinggi. Mencakup mekanika, termodinamika, dan gelombang."
+    },
+    {
+      "id": 8,
+      "title": "Negeri 5 Menara",
+      "author": "Ahmad Fuadi",
+      "isbn": "978-979-1227-79-2",
+      "category": "Novel",
+      "publisher": "Gramedia Pustaka",
+      "year": 2009,
+      "stock": 4,
+      "available": 0,
+      "cover": "https://picsum.photos/seed/menara/300/400",
+      "description": "Kisah Alif yang meninggalkan Tanah Minang untuk mondok di Pondok Pesantren Gontor dan memimpikan lima menara."
+    },
+    {
+      "id": 9,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "978-979-769-346-2",
+      "category": "Teknologi",
+      "publisher": "Prentice Hall",
+      "year": 2008,
+      "stock": 5,
+      "available": 3,
+      "cover": "https://picsum.photos/seed/clean/300/400",
+      "description": "Panduan menulis kode yang bersih, mudah dibaca, dan mudah dirawat. Wajib baca untuk setiap software developer."
+    },
+    {
+      "id": 10,
+      "title": "Ensiklopedia Dinosaurs",
+      "author": "Tim National Geographic",
+      "isbn": "978-979-1234-56-9",
+      "category": "Anak-anak",
+      "publisher": "National Geographic",
+      "year": 2021,
+      "stock": 7,
+      "available": 5,
+      "cover": "https://picsum.photos/seed/dino/300/400",
+      "description": "Ensiklopedia bergambar tentang dinosaurus untuk anak-anak. Dilengkapi ilustrasi full color dan fakta menarik."
+    },
+    {
+      "id": 11,
+      "title": "Sejarah Indonesia Modern",
+      "author": "M.C. Ricklefs",
+      "isbn": "978-979-1234-57-0",
+      "category": "Sejarah",
+      "publisher": "Gadjah Mada Press",
+      "year": 2015,
+      "stock": 3,
+      "available": 2,
+      "cover": "https://picsum.photos/seed/sejarah/300/400",
+      "description": "Tinjauan komprehensif sejarah Indonesia dari abad ke-16 hingga era reformasi."
+    },
+    {
+      "id": 12,
+      "title": "Dasar-Dasar Pemrograman Web",
+      "author": "Ajun Developer",
+      "isbn": "978-979-1234-57-1",
+      "category": "Teknologi",
+      "publisher": "Informatika",
+      "year": 2024,
+      "stock": 20,
+      "available": 18,
+      "cover": "https://picsum.photos/seed/webdev/300/400",
+      "description": "Buku panduan belajar HTML, CSS, JavaScript, dan PHP untuk pemula. Dilengkapi project perpustakaan digital."
+    }
+  ],
+  "categories": ["Novel", "Teknologi", "Sejarah", "Pendidikan", "Pengembangan Diri", "Sains", "Anak-anak"],
+  "members": [
+    { "id": 1, "name": "Budi Santoso", "email": "budi@email.com", "phone": "081234567890", "status": "active", "joined": "2024-01-15" },
+    { "id": 2, "name": "Siti Aminah", "email": "siti@email.com", "phone": "081987654321", "status": "active", "joined": "2024-03-20" },
+    { "id": 3, "name": "Ahmad Rizki", "email": "ahmad@email.com", "phone": "081112223333", "status": "active", "joined": "2024-06-01" },
+    { "id": 4, "name": "Dewi Lestari", "email": "dewi@email.com", "phone": "081445556666", "status": "inactive", "joined": "2023-11-10" }
+  ],
+  "loans": [
+    { "id": 1, "bookId": 1, "memberId": 1, "memberName": "Budi Santoso", "bookTitle": "Laskar Pelangi", "borrowDate": "2025-06-01", "dueDate": "2025-06-15", "returnDate": null, "status": "active" },
+    { "id": 2, "bookId": 3, "memberId": 2, "memberName": "Siti Aminah", "bookTitle": "Algoritma dan Struktur Data", "borrowDate": "2025-06-10", "dueDate": "2025-06-24", "returnDate": null, "status": "active" },
+    { "id": 3, "bookId": 8, "memberId": 3, "memberName": "Ahmad Rizki", "bookTitle": "Negeri 5 Menara", "borrowDate": "2025-05-20", "dueDate": "2025-06-03", "returnDate": null, "status": "overdue" },
+    { "id": 4, "bookId": 4, "memberId": 1, "memberName": "Budi Santoso", "bookTitle": "Sapiens", "borrowDate": "2025-05-01", "dueDate": "2025-05-15", "returnDate": "2025-05-14", "status": "returned" }
+  ]
+}
